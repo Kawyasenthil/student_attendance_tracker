@@ -1,0 +1,1 @@
+A beginner-friendly Python project designed to track student attendance and calculate attendance percentage. The program takes the student's name, total working days, and days attended as input, calculates the attendance percentage, and determines whether the student is eligible or not eligible based on the 75% attendance requirement.
